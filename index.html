@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <h1>Lumina Gallery</h1>
+        <p>A visual journey through imagination</p>
+    </header>
+
+    <main>
+        <!-- Category Filter -->
+        <section class="category-filter">
+            <button class="category-btn active" data-category="All">All</button>
+            <button class="category-btn" data-category="Abstract">Abstract</button>
+            <button class="category-btn" data-category="Urban">Urban</button>
+            <button class="category-btn" data-category="Nature">Nature</button>
+        </section>
+
+        <!-- Category Description -->
+        <section id="category-description" class="category-description">
+            <h2>All Collections</h2>
+            <p>Explore our complete library of 100 unique visions, spanning from deep space to the heart of the city.
+            </p>
+        </section>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-container">
+            <!-- Items injected via JS -->
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <button class="nav-btn prev-btn">&#10094;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Lightbox Display">
+            <div class="lightbox-caption">
+                <h3 id="caption-title"></h3>
+                <p id="caption-text"></p>
+            </div>
+        </div>
+        <button class="nav-btn next-btn">&#10095;</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Lumina Gallery. Created with Antigravity.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
